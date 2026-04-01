@@ -364,7 +364,7 @@ var settings = {
   outputToolLengthOffset      : false, // default: true, specifies if tool length offset code should be output (Hxx)
   outputToolDiameterOffset    : false, // default: true, specifies if tool diameter offset code should be output for tool radius compensation (Dxx)
   maximumSpindleRPM           : 99999, // specifies the maximum allowed tool spindle RPM
-  maximumToolNumber           : 31 // specifies the maximum allowed tool number
+  maximumToolNumber           : 100 // specifies the maximum allowed tool number
 };
 
 var compensateToolLength = false; // add the tool length to the pivot distance for nonTCP rotary heads
