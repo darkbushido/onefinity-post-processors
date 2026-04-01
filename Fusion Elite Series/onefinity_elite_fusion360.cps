@@ -374,7 +374,6 @@ function defineMachine() {
     error(localize("Cannot have fifth and fourth axis set"));
   }
   if (getProperty("fourthAxis", "none") != "none") {
-    var aAxis = createAxis({coordinate:0, table:true, axis:[(getProperty("fourthAxis") == "x") ? -1 : 0, (getProperty("fourthAxis") == "y") ? -1 : 0, 0], cyclic:true, tcp:useTCP, preference:0});
     machineConfiguration = new MachineConfiguration(aAxis);
 
     setMachineConfiguration(machineConfiguration);
